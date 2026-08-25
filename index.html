@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistencia Virtual 5to B</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>🏫 Centro Educativo</h1>
+
+        <h2>Asistencia Virtual 5to B</h2>
+
+        <div id="reloj"></div>
+
+        <input type="text" id="nombre" placeholder="Nombre Completo">
+
+        <input type="text" id="curso" placeholder="Curso">
+
+        <button onclick="registrar()">
+            Registrar Asistencia
+        </button>
+
+        <button onclick="verHistorial()">
+            Ver Historial
+        </button>
+
+        <button onclick="panelMaestro()">
+            Panel Maestro
+        </button>
+
+        <button onclick="descargarExcel()">
+            Descargar Excel
+        </button>
+
+        <button onclick="limpiarRegistros()">
+            Limpiar Registros
+        </button>
+
+        <div id="mensaje"></div>
+
+        <div id="panel"></div>
+
+        <div id="historial"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
